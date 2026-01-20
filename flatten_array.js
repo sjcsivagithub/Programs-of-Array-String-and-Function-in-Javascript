@@ -1,4 +1,4 @@
-function flattenedArray(arr) {
+function flattenArray(arr) {
   const flattened = [];
   for (let i = 0; i < arr.length; i++) {
     if (Array.isArray(arr[i])) {
